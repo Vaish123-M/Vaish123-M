@@ -8,9 +8,10 @@
 ---
 
 ## 💫 About Me
-- 🎓 **Education:** Computer Engineering student & tech enthusiast.
-- 💡 **Interests:** Building practical projects, solving problems, exploring emerging technologies, and participating in hackathons.
-- 🚀 **Goals:** Continuously learning by doing and improving skills through real-world applications and hands-on experience.
+- 🎓 **Education:** Final-year B.Tech Computer Engineering student at Cummins College of Engineering for Women, Nagpur (Graduating May 2027).
+- 💻 **Focus:** Backend, Full-Stack & AI/ML Engineering — building production-ready web apps, evaluation pipelines, and RAG systems.
+- 🏆 **Highlights:** Top 3 at IIT Bombay DevFusion 4.0 | Runner-up at IIT Madras Makeathon | 1st Place at VNIT Space Innovation Challenge.
+- 📬 **Open to:** SDE, Full-Stack, Backend & AI/ML internships (immediate) and full-time roles (post-May 2027).
 
 ---
 
@@ -68,7 +69,7 @@
 
 ## 🏆 Achievements
 
-→ **🥈 Runner-up — IIT Madras Makethon:**
+→ **🥈 Runner-up — IIT Madras Makeathon:**
 - Developed *EasyLift Grasper*, an assistive mechanical gripper designed to make object handling easier, securing **2nd place**.
 
 → **🥇 Winner — Space Innovation Challenge, VNIT Nagpur:**
@@ -80,16 +81,14 @@
 → **👩‍💻 Leadership & Student Initiatives:**
 - Served as **President of Unstop Igniters Club and Muktangan Club**, leading student initiatives, coordinating teams, and organizing technical and social activities.
 
----
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project Name | Description | Repo Link |
-| :--- | :--- | :---: |
-| **IntelliCredit** | AI-driven credit risk assessment and intelligent financial analytics platform designed to automate loan evaluation, analyze applicant risk profiles, and deliver actionable insights for smart decision-making. | [🔗 Repo](https://github.com/Vaish123-M/IntelliCredit) |
-| **Magical Eye** | Computer vision and AI-powered project built during the Enduraverse Hackathon, utilizing real-time image recognition and object tracking capabilities to solve accessibility challenges. | [🔗 Repo](https://github.com/Vaish123-M/Magical-Eye) |
-| **TalentSync AI** | Smart AI hiring and talent intelligence platform that streamlines candidate matching, automated resume screening, and skill verification to improve recruitment workflows. | [🔗 Repo](https://github.com/Vaish123-M/TalentSync-AI-Platform) |
-| **Hospital EMR ETL** | End-to-end Python ETL prototype designed to extract raw, unstructured Excel-based Electronic Medical Records (EMR), transform data models, and load them into a clean, normalized SQL database structure. | [🔗 Repo](https://github.com/Vaish123-M/Hospital-EMR-ETL-Prototype) |
-
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **OpenEnv Workbench** | Typed AI agent evaluation & benchmarking platform across 4 deterministic environments with SQLite trajectory logging and 66 Pytest tests in GitHub Actions CI. | Python, FastAPI, SQLite, React, Docker, Pytest | [Repo](https://github.com/Vaish123-M/openenv-workbench) |
+| **IntelliCredit** | Corporate credit underwriting platform ingesting GST, bank statements & annual reports to automate ratio calculations and CAM PDF generation. | Python, FastAPI, PostgreSQL, Celery, React, Docker | [Live Demo](https://intelli-credit-gamma.vercel.app/) \| [Repo](https://github.com/Vaish123-M/intelli-credit) |
+| **Magical Eye** | Real-time smart-factory defect detection achieving **99.45% test accuracy** on 7,200+ industrial images with Grad-CAM explainability. | PyTorch, ONNX Runtime, OpenCV, MLflow, FastAPI, React | [Repo](https://github.com/Vaish123-M/magical-eye-enduraverse) |
+| **TalentSync AI** | LLM-powered recruitment platform using RAG workflows and vector search for resume-to-role matching. | Python, Flask, React, RAG, Vector Search | [Live Demo](https://talentsync-ai-platform-q6cin84ob.vercel.app/) \| [Repo](https://github.com/Vaish123-M/TalentSync-AI-Platform) |
 
 
 
