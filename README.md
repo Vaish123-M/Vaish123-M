@@ -109,21 +109,4 @@
 
 ---
 
-## 🖥️ Terminal Mode
-```bash
-> whoami
-Vaishnavi Mamulkar | Computer Engineering Student
 
-> pwd
-~ /interests/tech-and-development
-
-> ls
-Full-Stack-Dev/
-AI-ML/
-Hackathons/
-Open-Source/
-
-> cat goals.txt
-Build practical, scalable applications.
-Solve real-world engineering problems.
-Continuously improve technical skills.
